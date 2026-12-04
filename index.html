@@ -1,1 +1,57 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA San Andreas</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 20px;
+  background: #222;
+  font-size: 25px;
+  font-weight: bold;
+}
+main { padding: 20px; }
+button {
+  background: #65b82e;
+  color: white;
+  border: 0;
+  padding: 15px 28px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+iframe {
+  width: 100%;
+  height: 75vh;
+  border: 0;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<header>GTA SAN ANDREAS</header>
+<main>
+  <h2>Original Browser Game</h2>
+  <button onclick="openGame()">PLAY GTA</button>
+  <div id="game"></div>
+</main>
+<script>
+function openGame() {
+  const frame = document.createElement("iframe");
+  frame.src = "https://old-school-games.win/ru/gtasa";
+  frame.allow = "fullscreen";
+  document.getElementById("game").replaceChildren(frame);
+}
+</script>
+</body>
+</html>
