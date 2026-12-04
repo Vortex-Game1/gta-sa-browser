@@ -47,10 +47,10 @@ iframe {
 </main>
 <script>
 function openGame() {
-  const frame = document.createElement("iframe");
-  frame.src = "https://old-school-games.win/ru/gtasa";
-  frame.allow = "fullscreen";
-  document.getElementById("game").replaceChildren(frame);
+  window.open(
+    "https://old-school-games.win/ru/gtasa",
+    "_blank"
+  );
 }
 </script>
 </body>
